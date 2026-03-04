@@ -1,6 +1,12 @@
 numpy
+<<<<<<< HEAD
 scipy
 matplotlib
 pandas
 streamlit
 scikit-learn
+=======
+pandas
+matplotlib
+scipy
+>>>>>>> daa59a8679ef25b288f043e01b19a0e480631c34
